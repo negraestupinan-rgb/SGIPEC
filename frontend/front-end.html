@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <img src="artifact:logo-image" alt="SGIPEC Logo">
+  <h1>Sistema de Gestión de Ingresos de Proveedores</h1>
+</header>
+
+  <title>SGIPEC - Sistema de Gestión de Ingresos de Proveedores</title>
+  <style>
+    /* Estilos CSS */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #003366;
+      color: #fff;
+      padding: 20px;
+    }
+    header img {
+      height: 40px;
+    }
+    nav {
+      background-color: #0099CC;
+      color: #fff;
+      padding: 10px;
+    }
+    nav ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+    nav li {
+      margin-right: 20px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+    }
+    main {
+      padding: 20px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      color: #003366;
+    }
+    form {
+      background-color: #f2f2f2;
+      padding: 20px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 12px 20px;
+      margin: 8px 0;
+      display: inline-block;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    button {
+      background-color: #003366;
+      color: #fff;
+      padding: 14px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    footer {
+      background-color: #003366;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="SGIPEC Logo">
+    <h1>Sistema de Gestión de Ingresos de Proveedores</h1>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#">Proveedores</a></li>
+      <li><a href="#">Perfil</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section>
+      <h2>Ingreso de Proveedores</h2>
+      <form>
+        <label for="nombre">Nombre del Proveedor:</label>
+        <input type="text" id="nombre" name="nombre" required>
+        <label for="empresa">Empresa:</label>
+        <input type="text" id="empresa" name="empresa" required>
+        <label for="producto">Producto/Servicio:</label>
+        <input type="text" id="producto" name="producto" required>
+        <label for="observaciones">Observaciones:</label>
+        <textarea id="observaciones" name="observaciones"></textarea>
+        <button type="submit">Registrar Proveedor</button>
+      </form>
+    </section>
+    <section>
+      <h2>Información Importante</h2>
+      <p>Aquí se mostrará información relevante para los usuarios.</p>
+    </section>
+    <section>
+      <h2>Acciones a Realizar</h2>
+      <p>Aquí se listarán las acciones que los usuarios pueden realizar en el sistema.</p>
+    </section>
+  </main>
+  <footer>
+</body>
+</html>

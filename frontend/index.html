@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SGIPEC | Gestión de Proveedores</title>
+    <link rel="stylesheet" href="estilos.css">
+    <!-- Aquí podrías incluir los scripts de React/PrimeReact en el futuro -->
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <div class="navbar-logo-icono"><img src="logo.png" alt="Logo"></div>
+            <div class="navbar-logo-texto">SGIPEC <span>v1.0.0</span></div>
+        </div>
+        <ul class="navbar-nav">
+            <li><a href="#" class="activo">Inicio</a></li>
+            <li><a href="#modulo-sgipec">Solicitudes</a></li>
+            <li><a href="#tecnologias">Tech</a></li>
+        </ul>
+        <div class="navbar-badge">Sistema Carcelario</div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-contenido">
+            <div class="hero-etiqueta">🚀 Sistema en ejecución</div>
+            <h1 class="hero-titulo">Gestión de <span>Ingresos de Proveedores</span></h1>
+            <p class="hero-descripcion">Plataforma centralizada para el control, auditoría y validación de proveedores en establecimientos carcelarios.</p>
+            <div class="hero-botones">
+                <button class="btn btn-primario" onclick="alert('Cargando módulo de registros...')">Nueva Solicitud</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MÓDULO SGIPEC INTEGRADO -->
+    <section id="modulo-sgipec" class="seccion">
+        <div class="seccion-etiqueta">Panel de Control</div>
+        <h2 class="seccion-titulo">Gestión de Solicitudes</h2>
+        <div id="app-root" class="progreso-card">
+            <!-- Aquí es donde montarás tu DataTable de PrimeReact -->
+            <p>Conectando con la base de datos MySQL (sistema_carcelario)...</p>
+            <div class="progreso-bar"><div class="progreso-fill completo" style="width: 45%;"></div></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-copy">&copy; 2026 SGIPEC - SENA ADSO Ficha 3186650</div>
+            <div class="footer-estado"><div class="estado-punto"></div> Conectado a MySQL</div>
+        </div>
+    </footer>
+<script src="app.js"></script>
+</body>
+</html>
